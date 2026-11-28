@@ -664,3 +664,8 @@ This project is **dual-licensed**:
 
 ---
 
+---
+
+## 💼 Need AI automation like this built for your business?
+
+I build custom AI agents, chatbots and RAG systems for small businesses in Mumbai — [AI Automation in Mumbai](https://www.samadshaikh.dev/services/ai-automation-mumbai) · [samadshaikh.dev](https://www.samadshaikh.dev/)
